@@ -1,0 +1,530 @@
+
+/* ========================================
+   DCE Modern Student Dashboard
+======================================== */
+
+.dce-dashboard-page {
+  width: 100%;
+  min-height: 100vh;
+  background: #f8fafc;
+  font-family: "Inter", Arial, sans-serif;
+}
+
+.dce-dashboard-page * {
+  box-sizing: border-box;
+}
+
+.dce-dashboard-main {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 36px 24px;
+}
+
+/* ========================================
+   Welcome Banner
+======================================== */
+
+.dce-dashboard-hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 38px;
+  margin-bottom: 28px;
+  background: linear-gradient(
+    135deg,
+    #0f172a,
+    #1e293b,
+    #334155
+  );
+  border-radius: 24px;
+  overflow: hidden;
+}
+
+.dce-dashboard-hero-decoration {
+  position: absolute;
+  top: -150px;
+  right: -70px;
+  width: 350px;
+  height: 350px;
+  background: rgba(249, 115, 22, 0.12);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.dce-dashboard-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 680px;
+}
+
+.dce-dashboard-eyebrow {
+  display: block;
+  color: #fdba74;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+}
+
+.dce-dashboard-hero h1 {
+  margin: 12px 0;
+  color: #ffffff;
+  font-size: clamp(25px, 3vw, 38px);
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -1px;
+}
+
+.dce-dashboard-hero p {
+  margin: 0;
+  color: #cbd5e1;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.dce-dashboard-hero-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 24px;
+  color: #e2e8f0;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.dce-dashboard-hero-brand svg {
+  color: #fb923c;
+  flex-shrink: 0;
+}
+
+.dce-dashboard-hero-icon {
+  position: relative;
+  z-index: 1;
+  width: 150px;
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: rgba(249, 115, 22, 0.09);
+  border: 1px solid rgba(249, 115, 22, 0.2);
+  border-radius: 30px;
+  color: #fb923c;
+}
+
+/* ========================================
+   Main Examination Card
+======================================== */
+
+.dce-dashboard-card {
+  padding: 32px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 24px;
+  box-shadow: 0 12px 40px rgba(15, 23, 42, 0.05);
+}
+
+.dce-dashboard-card-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 28px;
+}
+
+.dce-dashboard-section-icon {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff7ed;
+  border: 1px solid #fed7aa;
+  border-radius: 14px;
+  color: #ea580c;
+  flex-shrink: 0;
+}
+
+.dce-dashboard-card-header h2 {
+  margin: 0 0 5px;
+  color: #0f172a;
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.dce-dashboard-card-header p {
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* ========================================
+   Examination Details Grid
+======================================== */
+
+.dce-dashboard-details-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.dce-dashboard-detail-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  min-width: 0;
+  min-height: 112px;
+  padding: 20px 16px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  transition:
+    border-color 0.2s ease,
+    background 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.dce-dashboard-detail-card:hover {
+  background: #ffffff;
+  border-color: #fdba74;
+  box-shadow: 0 5px 18px rgba(15, 23, 42, 0.05);
+}
+
+.dce-dashboard-detail-icon {
+  width: 43px;
+  height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff7ed;
+  border-radius: 11px;
+  color: #ea580c;
+  flex-shrink: 0;
+}
+
+.dce-dashboard-detail-content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.dce-dashboard-detail-label {
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.dce-dashboard-detail-value {
+  margin: 0;
+  color: #0f172a;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+/* ========================================
+   Examination Instructions
+======================================== */
+
+.dce-dashboard-instructions {
+  margin-top: 28px;
+  padding: 22px;
+  background: #fff7ed;
+  border: 1px solid #fed7aa;
+  border-radius: 14px;
+}
+
+.dce-dashboard-instructions-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+  color: #ea580c;
+}
+
+.dce-dashboard-instructions-heading h3 {
+  margin: 0;
+  color: #9a3412;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.dce-dashboard-instructions-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 20px;
+}
+
+.dce-dashboard-instruction {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  color: #9a3412;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.dce-dashboard-instruction svg {
+  margin-top: 2px;
+  color: #ea580c;
+  flex-shrink: 0;
+}
+
+/* ========================================
+   Start Examination Button
+======================================== */
+
+.dce-dashboard-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  margin-top: 30px;
+  padding-top: 28px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.dce-dashboard-start {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  width: 100%;
+  max-width: 380px;
+  min-height: 58px;
+  padding: 16px 28px;
+  background: linear-gradient(
+    135deg,
+    #c2410c,
+    #ea580c
+  );
+  border: none;
+  border-radius: 13px;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(234, 88, 12, 0.23);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+.dce-dashboard-start:hover:not(:disabled) {
+  background: linear-gradient(
+    135deg,
+    #9a3412,
+    #c2410c
+  );
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(234, 88, 12, 0.3);
+}
+
+.dce-dashboard-start:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.dce-dashboard-start:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.dce-dashboard-start:focus-visible {
+  outline: 3px solid #fdba74;
+  outline-offset: 4px;
+}
+
+.dce-dashboard-action-note {
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+  text-align: center;
+}
+
+.dce-dashboard-unavailable {
+  margin: 0;
+  color: #b91c1c;
+  font-size: 13px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* Footer Note */
+
+.dce-dashboard-footer-note {
+  margin-top: 26px;
+  color: #94a3b8;
+  font-size: 12px;
+  text-align: center;
+  line-height: 1.7;
+}
+
+/* ========================================
+   Tablet Responsive
+======================================== */
+
+@media screen and (max-width: 1024px) {
+  .dce-dashboard-details-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dce-dashboard-hero {
+    padding: 30px;
+  }
+
+  .dce-dashboard-card {
+    padding: 26px;
+  }
+
+  .dce-dashboard-hero-icon {
+    width: 120px;
+    height: 120px;
+  }
+
+  .dce-dashboard-hero-icon svg {
+    width: 80px;
+    height: 80px;
+  }
+}
+
+/* ========================================
+   Mobile Responsive
+======================================== */
+
+@media screen and (max-width: 768px) {
+  .dce-dashboard-main {
+    padding: 24px 16px;
+  }
+
+  .dce-dashboard-hero {
+    padding: 26px;
+    border-radius: 18px;
+    margin-bottom: 20px;
+  }
+
+  .dce-dashboard-hero-icon {
+    display: none;
+  }
+
+  .dce-dashboard-card {
+    padding: 22px;
+    border-radius: 18px;
+  }
+
+  .dce-dashboard-instructions-list {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .dce-dashboard-details-grid {
+    gap: 12px;
+  }
+
+  .dce-dashboard-detail-card {
+    flex-direction: column;
+    padding: 16px;
+    gap: 12px;
+  }
+
+  .dce-dashboard-detail-value {
+    font-size: 14px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .dce-dashboard-main {
+    padding: 18px 12px;
+  }
+
+  .dce-dashboard-hero {
+    padding: 24px 20px;
+  }
+
+  .dce-dashboard-hero h1 {
+    font-size: 26px;
+  }
+
+  .dce-dashboard-hero p {
+    font-size: 13px;
+  }
+
+  .dce-dashboard-card {
+    padding: 18px;
+  }
+
+  .dce-dashboard-card-header {
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+
+  .dce-dashboard-card-header h2 {
+    font-size: 19px;
+  }
+
+  .dce-dashboard-card-header p {
+    font-size: 11px;
+  }
+
+  .dce-dashboard-section-icon {
+    width: 44px;
+    height: 44px;
+  }
+
+  .dce-dashboard-detail-card {
+    padding: 14px 12px;
+  }
+
+  .dce-dashboard-detail-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .dce-dashboard-detail-label {
+    font-size: 9px;
+  }
+
+  .dce-dashboard-detail-value {
+    font-size: 13px;
+  }
+
+  .dce-dashboard-instructions {
+    padding: 16px;
+    margin-top: 20px;
+  }
+
+  .dce-dashboard-instruction {
+    font-size: 12px;
+  }
+
+  .dce-dashboard-start {
+    max-width: 100%;
+    padding: 14px 16px;
+    font-size: 14px;
+  }
+}
+
+@media screen and (max-width: 340px) {
+  .dce-dashboard-details-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .dce-dashboard-detail-card,
+  .dce-dashboard-start {
+    transition: none;
+  }
+}

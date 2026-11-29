@@ -1,0 +1,221 @@
+
+/* ========================================
+   DCE Modern Loading Overlay
+======================================== */
+
+.dce-loader-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(15, 23, 42, 0.35);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  font-family: "Inter", Arial, sans-serif;
+}
+
+.dce-loader-overlay * {
+  box-sizing: border-box;
+}
+
+/* ========================================
+   Loader Card
+======================================== */
+
+.dce-loader-card {
+  width: 100%;
+  max-width: 300px;
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 24px;
+  box-shadow: 0 24px 70px rgba(15, 23, 42, 0.2);
+  text-align: center;
+  animation: dce-loader-appear 0.25s ease-out;
+}
+
+/* ========================================
+   Animated Spinner
+======================================== */
+
+.dce-loader-spinner-container {
+  position: relative;
+  width: 80px;
+  height: 80px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dce-loader-spinner {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 5px solid #ffedd5;
+  border-top-color: #ea580c;
+  border-right-color: #f97316;
+  border-radius: 50%;
+  animation: dce-loader-spin 0.9s linear infinite;
+}
+
+.dce-loader-brand {
+  position: relative;
+  color: #0f172a;
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+/* ========================================
+   Loader Text
+======================================== */
+
+.dce-loader-title {
+  margin: 0 0 8px;
+  padding: 0;
+  color: #0f172a;
+  font-size: 21px;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.dce-loader-description {
+  margin: 0;
+  padding: 0;
+  color: #64748b;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+/* ========================================
+   Animated Loading Dots
+======================================== */
+
+.dce-loader-dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 20px;
+}
+
+.dce-loader-dots span {
+  display: block;
+  width: 7px;
+  height: 7px;
+  background: #ea580c;
+  border-radius: 50%;
+  animation: dce-loader-pulse 1.2s ease-in-out infinite;
+}
+
+.dce-loader-dots span:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.dce-loader-dots span:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.dce-loader-dots span:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+/* ========================================
+   Animations
+======================================== */
+
+@keyframes dce-loader-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes dce-loader-pulse {
+  0%,
+  80%,
+  100% {
+    opacity: 0.4;
+    transform: scale(0.8);
+  }
+
+  40% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+}
+
+@keyframes dce-loader-appear {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.95);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* ========================================
+   Mobile Responsive
+======================================== */
+
+@media screen and (max-width: 480px) {
+  .dce-loader-overlay {
+    padding: 16px;
+  }
+
+  .dce-loader-card {
+    max-width: 260px;
+    padding: 28px 20px;
+    border-radius: 20px;
+  }
+
+  .dce-loader-spinner-container {
+    width: 65px;
+    height: 65px;
+    margin-bottom: 18px;
+  }
+
+  .dce-loader-spinner {
+    border-width: 4px;
+  }
+
+  .dce-loader-brand {
+    font-size: 15px;
+  }
+
+  .dce-loader-title {
+    font-size: 19px;
+  }
+
+  .dce-loader-description {
+    font-size: 13px;
+  }
+}
+
+/* ========================================
+   Accessibility
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .dce-loader-card,
+  .dce-loader-spinner,
+  .dce-loader-dots span {
+    animation: none;
+  }
+}

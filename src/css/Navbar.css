@@ -1,0 +1,345 @@
+
+/* ========================================
+   DCE Modern Student Navigation
+======================================== */
+
+.dce-navbar {
+  width: 100%;
+  background: #ffffff;
+  font-family: "Inter", Arial, sans-serif;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+}
+
+.dce-navbar * {
+  box-sizing: border-box;
+}
+
+/* Top Bar */
+
+.dce-navbar-top {
+  background: #0f172a;
+}
+
+.dce-navbar-top-content {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 10px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  color: #cbd5e1;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.dce-navbar-top-brand {
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  text-transform: none;
+}
+
+/* Main Navigation */
+
+.dce-navbar-content {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 20px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+/* Student Profile */
+
+.dce-navbar-profile {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 0;
+}
+
+.dce-navbar-avatar {
+  width: 64px;
+  height: 64px;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff7ed;
+  border: 1px solid #fed7aa;
+  border-radius: 18px;
+  flex-shrink: 0;
+}
+
+.dce-navbar-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.dce-navbar-profile-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.dce-navbar-welcome {
+  color: #64748b;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+  text-transform: uppercase;
+}
+
+.dce-navbar-name {
+  margin: 0;
+  color: #0f172a;
+  font-size: 23px;
+  font-weight: 800;
+  line-height: 1.3;
+  letter-spacing: -0.5px;
+  overflow-wrap: anywhere;
+}
+
+.dce-navbar-session {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #15803d;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.dce-navbar-status-dot {
+  width: 7px;
+  height: 7px;
+  background: #16a34a;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* Navigation Actions */
+
+.dce-navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-shrink: 0;
+}
+
+/* Date Card */
+
+.dce-navbar-date {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+.dce-navbar-date-icon {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff7ed;
+  color: #ea580c;
+  border-radius: 9px;
+  flex-shrink: 0;
+}
+
+.dce-navbar-date-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.dce-navbar-date-label {
+  color: #64748b;
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.dce-navbar-date-value {
+  color: #0f172a;
+  font-size: 14px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* Divider */
+
+.dce-navbar-divider {
+  width: 1px;
+  height: 40px;
+  background: #e2e8f0;
+}
+
+/* Logout Button */
+
+.dce-navbar-logout {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 46px;
+  padding: 12px 20px;
+  background: #fff1f2;
+  border: 1px solid #fecdd3;
+  border-radius: 12px;
+  color: #dc2626;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.dce-navbar-logout:hover {
+  background: #dc2626;
+  border-color: #dc2626;
+  color: #ffffff;
+}
+
+.dce-navbar-logout:active {
+  background: #b91c1c;
+}
+
+.dce-navbar-logout:focus-visible {
+  outline: 3px solid #fca5a5;
+  outline-offset: 3px;
+}
+
+/* Bottom Accent */
+
+.dce-navbar-accent {
+  height: 3px;
+  background: linear-gradient(
+    90deg,
+    #ea580c,
+    #f97316,
+    #fbbf24
+  );
+}
+
+/* Tablet Responsive */
+
+@media screen and (max-width: 768px) {
+  .dce-navbar-top-content {
+    padding: 10px 20px;
+  }
+
+  .dce-navbar-top-brand {
+    display: none;
+  }
+
+  .dce-navbar-content {
+    padding: 16px 20px;
+    gap: 16px;
+  }
+
+  .dce-navbar-avatar {
+    width: 54px;
+    height: 54px;
+    border-radius: 14px;
+  }
+
+  .dce-navbar-profile {
+    gap: 12px;
+  }
+
+  .dce-navbar-name {
+    font-size: 19px;
+  }
+
+  .dce-navbar-actions {
+    gap: 12px;
+  }
+
+  .dce-navbar-divider {
+    display: none;
+  }
+
+  .dce-navbar-date {
+    padding: 8px 12px;
+  }
+
+  .dce-navbar-logout {
+    padding: 10px 14px;
+  }
+}
+
+/* Mobile Responsive */
+
+@media screen and (max-width: 600px) {
+  .dce-navbar-top-content {
+    justify-content: center;
+    font-size: 10px;
+  }
+
+  .dce-navbar-content {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 16px;
+    gap: 16px;
+  }
+
+  .dce-navbar-profile {
+    width: 100%;
+  }
+
+  .dce-navbar-actions {
+    width: 100%;
+    justify-content: space-between;
+    padding-top: 14px;
+    border-top: 1px solid #e2e8f0;
+  }
+
+  .dce-navbar-date {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .dce-navbar-date-icon {
+    width: 30px;
+    height: 30px;
+  }
+
+  .dce-navbar-date-label {
+    font-size: 9px;
+  }
+
+  .dce-navbar-date-value {
+    font-size: 13px;
+  }
+
+  .dce-navbar-logout {
+    min-height: 48px;
+    font-size: 13px;
+  }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .dce-navbar-logout {
+    transition: none;
+  }
+}

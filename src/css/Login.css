@@ -1,0 +1,598 @@
+
+/* ========================================
+   DCE Modern Login Page
+======================================== */
+
+.dce-login-page {
+  width: 100%;
+  min-height: auto;
+  background: #f8fafc;
+  font-family: "Inter", Arial, sans-serif;
+}
+
+.dce-login-page * {
+  box-sizing: border-box;
+}
+
+.dce-login-main {
+  width: 100%;
+  padding: 48px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Main Login Card */
+
+.dce-login-card {
+  width: 100%;
+  max-width: 1120px;
+  min-height: 680px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(15, 23, 42, 0.08);
+}
+
+/* ========================================
+   Left Branding Panel
+======================================== */
+
+.dce-login-brand-panel {
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 44px;
+  overflow: hidden;
+  background: linear-gradient(
+    145deg,
+    #0f172a 0%,
+    #1e293b 60%,
+    #334155 100%
+  );
+  color: #ffffff;
+}
+
+.dce-login-brand-content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+}
+
+.dce-login-decoration {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.dce-login-decoration-one {
+  width: 350px;
+  height: 350px;
+  top: -150px;
+  right: -140px;
+  background: rgba(249, 115, 22, 0.12);
+}
+
+.dce-login-decoration-two {
+  width: 300px;
+  height: 300px;
+  bottom: -150px;
+  left: -100px;
+  background: rgba(148, 163, 184, 0.08);
+}
+
+/* Logo */
+
+.dce-login-logo {
+  width: 82px;
+  height: 82px;
+  padding: 10px;
+  margin-bottom: 28px;
+  background: #ffffff;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dce-login-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Branding Text */
+
+.dce-login-eyebrow {
+  display: block;
+  color: #fdba74;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.dce-login-brand-heading {
+  margin: 14px 0 16px;
+  color: #ffffff;
+  font-size: clamp(30px, 3vw, 43px);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+}
+
+.dce-login-brand-heading span {
+  color: #fb923c;
+}
+
+.dce-login-brand-description {
+  margin: 0;
+  max-width: 390px;
+  color: #cbd5e1;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* Illustration */
+
+.dce-login-illustration {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 175px;
+  margin: 20px 0;
+}
+
+.dce-login-illustration img {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+/* Features */
+
+.dce-login-features {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.dce-login-feature {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #e2e8f0;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.dce-login-feature-icon {
+  width: 25px;
+  height: 25px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  background: rgba(249, 115, 22, 0.15);
+  color: #fb923c;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.dce-login-brand-footer {
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #475569;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+/* ========================================
+   Right Login Form Panel
+======================================== */
+
+.dce-login-form-panel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px;
+  background: #ffffff;
+}
+
+.dce-login-form-content {
+  width: 100%;
+  max-width: 400px;
+}
+
+.dce-login-mobile-brand {
+  display: none;
+}
+
+.dce-login-heading-icon {
+  width: 58px;
+  height: 58px;
+  margin-bottom: 24px;
+  background: #fff7ed;
+  border: 1px solid #fed7aa;
+  border-radius: 16px;
+  color: #ea580c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dce-login-form-eyebrow {
+  display: block;
+  color: #ea580c;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.dce-login-title {
+  margin: 10px 0;
+  color: #0f172a;
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: -1.2px;
+  line-height: 1.2;
+}
+
+.dce-login-subtitle {
+  margin: 0 0 32px;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* ========================================
+   Form Fields
+======================================== */
+
+.dce-login-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.dce-login-field {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.dce-login-field label {
+  margin: 0;
+  color: #334155;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.dce-login-input-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.dce-login-input-icon {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 48px;
+  height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #94a3b8;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.dce-login-input {
+  display: block;
+  width: 100%;
+  height: 54px;
+  margin: 0;
+  padding: 0 16px 0 48px;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  background: #f8fafc;
+  color: #0f172a;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+.dce-login-input::placeholder {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.dce-login-input:hover {
+  border-color: #94a3b8;
+}
+
+.dce-login-input:focus {
+  background: #ffffff;
+  border-color: #ea580c;
+  box-shadow: 0 0 0 4px rgba(234, 88, 12, 0.1);
+}
+
+.dce-login-input-wrapper:focus-within
+.dce-login-input-icon {
+  color: #ea580c;
+}
+
+/* Password Field */
+
+.dce-login-password {
+  padding-right: 52px;
+}
+
+.dce-login-password-toggle {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 52px;
+  height: 54px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 10px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.dce-login-password-toggle img {
+  width: 19px;
+  height: 19px;
+  object-fit: contain;
+  opacity: 0.65;
+}
+
+.dce-login-password-toggle:hover img {
+  opacity: 1;
+}
+
+/* ========================================
+   Submit Button
+======================================== */
+
+.dce-login-submit {
+  width: 100%;
+  min-height: 54px;
+  padding: 14px 20px;
+  margin-top: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: linear-gradient(
+    135deg,
+    #ea580c,
+    #f97316
+  );
+  border: none;
+  border-radius: 12px;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(234, 88, 12, 0.2);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+.dce-login-submit:hover:not(:disabled) {
+  background: linear-gradient(
+    135deg,
+    #c2410c,
+    #ea580c
+  );
+  transform: translateY(-1px);
+  box-shadow: 0 8px 22px rgba(234, 88, 12, 0.3);
+}
+
+.dce-login-submit:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.dce-login-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* Divider */
+
+.dce-login-divider {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 4px 0;
+}
+
+.dce-login-divider span {
+  height: 1px;
+  flex: 1;
+  background: #e2e8f0;
+}
+
+.dce-login-divider p {
+  margin: 0;
+  color: #64748b;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+/* Registration Button */
+
+.dce-login-register {
+  width: 100%;
+  min-height: 50px;
+  padding: 12px 20px;
+  border: 1px solid #ea580c;
+  border-radius: 12px;
+  background: #fff7ed;
+  color: #c2410c;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+.dce-login-register:hover {
+  background: #ea580c;
+  color: #ffffff;
+}
+
+.dce-login-submit:focus-visible,
+.dce-login-register:focus-visible,
+.dce-login-password-toggle:focus-visible {
+  outline: 3px solid #fdba74;
+  outline-offset: 3px;
+}
+
+/* Footer */
+
+.dce-login-footer {
+  margin-top: 30px;
+  color: #94a3b8;
+  font-size: 11px;
+  text-align: center;
+  line-height: 1.8;
+}
+
+/* ========================================
+   Tablet Responsive
+======================================== */
+
+@media screen and (max-width: 1024px) {
+  .dce-login-main {
+    padding: 32px 20px;
+  }
+
+  .dce-login-brand-panel {
+    padding: 32px;
+  }
+
+  .dce-login-form-panel {
+    padding: 32px;
+  }
+
+  .dce-login-card {
+    min-height: 620px;
+  }
+
+  .dce-login-brand-heading {
+    font-size: 32px;
+  }
+}
+
+/* ========================================
+   Mobile Responsive
+======================================== */
+
+@media screen and (max-width: 768px) {
+  .dce-login-main {
+    padding: 28px 16px;
+  }
+
+  .dce-login-card {
+    max-width: 480px;
+    min-height: auto;
+    grid-template-columns: 1fr;
+    border-radius: 24px;
+  }
+
+  .dce-login-brand-panel {
+    display: none;
+  }
+
+  .dce-login-form-panel {
+    padding: 32px 26px;
+  }
+
+  .dce-login-mobile-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 28px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e2e8f0;
+  }
+
+  .dce-login-mobile-brand img {
+    width: 44px;
+    height: 44px;
+    object-fit: contain;
+  }
+
+  .dce-login-mobile-brand span {
+    color: #0f172a;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.5;
+  }
+
+  .dce-login-title {
+    font-size: 29px;
+  }
+
+  .dce-login-heading-icon {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 20px;
+  }
+
+  .dce-login-subtitle {
+    margin-bottom: 26px;
+  }
+}
+
+@media screen and (max-width: 380px) {
+  .dce-login-main {
+    padding: 16px 10px;
+  }
+
+  .dce-login-form-panel {
+    padding: 26px 18px;
+  }
+
+  .dce-login-title {
+    font-size: 26px;
+  }
+
+  .dce-login-card {
+    border-radius: 18px;
+  }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .dce-login-input,
+  .dce-login-submit,
+  .dce-login-register {
+    transition: none;
+  }
+}

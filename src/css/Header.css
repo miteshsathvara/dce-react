@@ -1,0 +1,293 @@
+
+/* ========================================
+   DCE Modern Header
+======================================== */
+
+.dce-header {
+  position: relative !important;
+  top: auto;
+  left: auto;
+  width: 100%;
+  flex-shrink: 0;
+  background: #ffffff;
+  font-family: "Inter", Arial, sans-serif;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+}
+
+.dce-header * {
+  box-sizing: border-box;
+}
+
+/* ========================================
+   Top Information Bar
+======================================== */
+
+.dce-top-bar {
+  width: 100%;
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+.dce-top-content {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 10px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.dce-portal-label {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
+
+.dce-secure-label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.dce-secure-label svg {
+  color: #fb923c;
+  flex-shrink: 0;
+}
+
+/* ========================================
+   Main Header
+======================================== */
+
+.dce-main-header {
+  width: 100%;
+  background: #ffffff;
+}
+
+.dce-header-content {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 24px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+/* ========================================
+   Brand and Logo
+======================================== */
+
+.dce-brand {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  min-width: 0;
+}
+
+.dce-logo-container {
+  width: 88px;
+  height: 88px;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff7ed;
+  border: 1px solid #fed7aa;
+  border-radius: 20px;
+  flex-shrink: 0;
+}
+
+.dce-logo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.dce-brand-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  min-width: 0;
+}
+
+.dce-brand-tagline {
+  color: #ea580c;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+}
+
+.dce-brand-title {
+  margin: 0;
+  padding: 0;
+  color: #0f172a;
+  font-size: clamp(20px, 2.5vw, 32px);
+  font-weight: 800;
+  line-height: 1.3;
+  letter-spacing: -0.8px;
+  text-shadow: none;
+}
+
+.dce-brand-subtitle {
+  margin: 0;
+  color: #64748b;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+/* ========================================
+   Examination Portal Badge
+======================================== */
+
+.dce-portal-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 10px 16px;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 50px;
+  color: #15803d;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.dce-status-dot {
+  display: block;
+  width: 8px;
+  height: 8px;
+  background: #16a34a;
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px rgba(22, 163, 74, 0.1);
+}
+
+/* ========================================
+   Bottom Accent
+======================================== */
+
+.dce-header-accent {
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(
+    90deg,
+    #c2410c,
+    #ea580c,
+    #f97316,
+    #fbbf24
+  );
+}
+
+/* ========================================
+   Tablet Responsive
+======================================== */
+
+@media screen and (max-width: 768px) {
+  .dce-top-content {
+    padding: 9px 20px;
+  }
+
+  .dce-header-content {
+    padding: 20px;
+    gap: 16px;
+  }
+
+  .dce-brand {
+    gap: 14px;
+  }
+
+  .dce-logo-container {
+    width: 70px;
+    height: 70px;
+    border-radius: 16px;
+  }
+
+  .dce-brand-title {
+    font-size: 23px;
+  }
+
+  .dce-brand-subtitle {
+    font-size: 13px;
+  }
+
+  .dce-brand-tagline {
+    font-size: 9px;
+    letter-spacing: 1.2px;
+  }
+
+  .dce-portal-badge {
+    padding: 8px 12px;
+    font-size: 11px;
+  }
+}
+
+/* ========================================
+   Mobile Responsive
+======================================== */
+
+@media screen and (max-width: 480px) {
+  .dce-top-content {
+    padding: 8px 14px;
+    gap: 8px;
+  }
+
+  .dce-portal-label,
+  .dce-secure-label {
+    font-size: 9px;
+  }
+
+  .dce-secure-label {
+    gap: 4px;
+  }
+
+  .dce-secure-label svg {
+    width: 12px;
+    height: 12px;
+  }
+
+  .dce-header-content {
+    padding: 16px 14px;
+  }
+
+  .dce-brand {
+    gap: 12px;
+  }
+
+  .dce-logo-container {
+    width: 58px;
+    height: 58px;
+    padding: 5px;
+    border-radius: 12px;
+  }
+
+  .dce-brand-title {
+    font-size: 19px;
+    letter-spacing: -0.4px;
+  }
+
+  .dce-brand-tagline {
+    font-size: 8px;
+    letter-spacing: 0.8px;
+  }
+
+  .dce-brand-subtitle {
+    font-size: 11px;
+  }
+
+  .dce-portal-badge {
+    display: none;
+  }
+
+  .dce-header-accent {
+    height: 3px;
+  }
+}
