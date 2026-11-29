@@ -1,6 +1,5 @@
 
 import React from "react";
-import "../../css/Style.css";
 import "../../css/Header.css";
 import HeaderLogo from "../../assets/r_logo.png";
 

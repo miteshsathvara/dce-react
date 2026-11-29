@@ -1,6 +1,5 @@
 
 import React from "react";
-import "../../css/Style.css";
 import "../../css/Thankyou.css";
 import NavBar from "../Header/Navbar";
 
