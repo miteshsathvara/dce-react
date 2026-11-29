@@ -1,5 +1,4 @@
 import React, { useEffect, useState } from 'react';
-import HumanStart from '../../assets/human-start.png';
 import { useNavigate } from "react-router-dom";
 import api from '../Dashboard/api';
 import { toast } from "react-toastify";
@@ -53,7 +52,7 @@ const Exam = () => {
     };
 
     fetchQuestions();
-  }, []);
+  }, [type_id]);
   // Handle Next Question Logic 
   const handleNextQuestion = async (e) => {
     setLoading(true);
